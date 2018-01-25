@@ -1,6 +1,6 @@
 List of features used to search Web archived images
 
-# Page features - relative to the Web page that contained the image
+# Page features - relative to the Web page that contains the image
 * pageURL - URL of the Web page
 * pageTstamp - timestamp of the web page, i.e. the date where the web page was crawled 
 * pageTitle - the <title> text of the web page
